@@ -6,3 +6,12 @@ We are working in Agile method, the project form will repond corrctely as every 
 * Visual Studio Code
 * Git, Github
 * Angular
+
+# Risk management:
+| Risk  | Severity | Response |
+| ------------- | ------------- | ------------- |
+| Lack of time / delays in project progress  | Medium  | Pre-categorize requirements by importance and conclude with the client on which of them can not be waived  |
+| Lack of resources  | Small  | Alternative cheap Resources  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
