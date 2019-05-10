@@ -11,7 +11,7 @@ We are working in Agile method, the project form will repond corrctely as every 
 | Risk  | Severity | Response |
 | ------------- | ------------- | ------------- |
 | Lack of time / delays in project progress  | Medium  | Pre-categorize requirements by importance and conclude with the client on which of them can not be waived  |
-| Lack of resources  | Small  | Alternative cheap Resources  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| Lack of resources  | low  | Alternative cheap Resources  |
+| Sudden changes from the client side  | High  | Save spare time and incrace the meeting with the client|
+| Lack of communication on the team  | Medium  | Once a week Face-to-face meeting and fully conection by what up group|
+| Unexpected security problem in the system  | High  | In-depth tests for each change  |
