@@ -21,6 +21,6 @@ We are working in Agile method, the project form will repond corrctely as every 
 | ------------- | ------------- |
 | Login  | Set in the main page of the website, give access by password to the registered users  |
 | Donors  | This label will use to save the detail about the company donors. it will save the history of each one of them  |
-| Event  | The company detail for each event. where it's take a plase and wich data and more ditail about the activit, how is the guide etc. |
+| Event  | The company details for each event. where it's take a place and when etc. |
 
 
