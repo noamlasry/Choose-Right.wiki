@@ -1,3 +1,3 @@
 # Development Methode 
 
-Our team is working in Agile method. Every update in the product is presented and validated by the client, and adjusted according to his rejections.
+We are working in Agile method, the project form will repond corrctely as every update that will come, exactly like one of the agile attributes, once there is an update the all system will be affected immediately by it. our team work in full corporation and consecutive contact with the client.
