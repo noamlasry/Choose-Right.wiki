@@ -1,6 +1,6 @@
 # Development Method: 
 
-Our team works in the Agile method. Any update or change is presented and evaluated by the client. In ideal, the team tries to deliver small releases of the product every two weeks in order to ensure the cleant full satisfaction.
+Our team works in the Agile method. Any update or change is presented and evaluated by the client. In ideal, the team tries to deliver small releases of the product every two weeks in order to ensure the client full satisfaction.
 
 # Development tools:
 * Visual Studio Code
