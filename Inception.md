@@ -29,4 +29,5 @@ We are working in Agile method, the project form will respond correctly for each
 |classes|information and history about classes. whos the lecturer and what school etc.|
 
 # Initial architecture:
+![](http://www.up2me.co.il/images/15742118.jpg)
 ![](http://www.up2me.co.il/v.php?file=15742118.jpg)
