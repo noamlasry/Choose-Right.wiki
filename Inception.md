@@ -26,7 +26,7 @@ Our team works in the Agile method. Any update or change is presented and evalua
 | Donors  | This label will use to save the details about the company donors. it will save the history of each one of them.  |
 | Event  | The companys details of each event. where it takes place and when etc. |
 |Staff| Details about the current staff for contactinng each other. |
-|Classes| Shows information and history about classes and courses. Additionally displays the lecturer, school etc.|
+|Classes| Shows information and history about classes and courses. Additionally displays the lecturer, schoole contact person, school name etc.|
 
 # Initial architecture:
 ![](http://www.up2me.co.il/images/15742118.jpg)
