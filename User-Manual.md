@@ -3,4 +3,4 @@ The web will provide an access to the organization contants. all the employees/v
 
 # How it's work?
 Each member in the organization can access to the website by simple registration.
-the user can find all about the currect activity you have in one click on the Event Label. 
+All information will be accessible at a click away to each user. 
