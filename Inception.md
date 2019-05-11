@@ -21,7 +21,7 @@ Our team works in the Agile method. Any update or change is presented and evalua
 # Use case:
 | Use case  | Description |
 | ------------- | ------------- |
-| Login  | Set in the main page of the website, grant access by password to the registered users  |
+| Login  | Set in the main page of the website, grants access by password to the registered users  |
 |Home|this is the main page that directs the user to the action he wants to do. |
 | Donors  | This label will use to save the details about the company donors. it will save the history of each one of them.  |
 | Event  | The companys details of each event. where it takes place and when etc. |
