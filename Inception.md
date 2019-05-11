@@ -13,7 +13,7 @@ Our team works in the Agile method. Any update or change is presented and evalua
 | Risk  | Severity | Response |
 | ------------- | ------------- | ------------- |
 | Lack of time / delays in project progress  | Medium  | Pre-categorize requirements by importance and conclude with the client on which of them can not be waived  |
-| Lack of resources  | low  | Alternative cheap Resources  |
+| Lack of resources  | low  | Alternative cheap Resources shown in the course   |
 | Sudden changes from the client side  | High  | Save spare time and incrace the meeting with the client|
 | Lack of communication on the team  | Medium  | Once a week Face-to-face meeting and fully conection by what up group|
 | Unexpected security problem in the system  | High  | In-depth tests for each change  |
@@ -26,7 +26,7 @@ Our team works in the Agile method. Any update or change is presented and evalua
 | Donors  | This label will use to save the details about the company donors. it will save the history of each one of them.  |
 | Event  | The companys details of each event. where it takes place and when etc. |
 |Staff| Details about the current staff for contactinng each other. |
-|Classes| Shows information and history about classes and courses. Additionally displays the lecturer, schoole contact person, school name etc.|
+|Classes| Shows information and history about classes and courses. Additionally displays the lecturer, school contact person, school name etc.|
 
 # Initial architecture:
 ![](http://www.up2me.co.il/images/15742118.jpg)
