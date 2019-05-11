@@ -28,3 +28,5 @@ We are working in Agile method, the project form will respond correctly for each
 |staff| details about the current staff for contactinng each other. |
 |classes|information and history about classes. whos the lecturer and what school etc.|
 
+# Initial architecture:
+![](http://www.up2me.co.il/v.php?file=15742118.jpg)
