@@ -24,5 +24,5 @@ We are working in Agile method, the project form will repond corrctely as every 
 | Login  | Set in the main page of the website, give access by password to the registered users  |
 | Donors  | This label will use to save the details about the company donors. it will save the history of each one of them.  |
 | Event  | The companys details of each event. where it takes place and when etc. |
-vds
+|staff| details about the current staff for contactinng each other|
 
