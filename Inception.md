@@ -1,6 +1,6 @@
 # Development Method: 
 
-We are working in Agile method, the project form will respond correctly for each change of every team member, exactly like one of the agile attributes, once there is an update all of the system will be affected immediately by it. our team works in full corporation and consecutive contact with the client.
+Our team works in the Agile method. Any update or change is presented and evaluated by the client. In ideal, the team tries to deliver small releases of the product every two weeks in order to ensure the cleant full satisfaction.
 
 # Development tools:
 * Visual Studio Code
