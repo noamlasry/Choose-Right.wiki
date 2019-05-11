@@ -2,4 +2,4 @@
 * Noam Lasry
 * Amir Besig
 * Yitzchak Schwarz
-* ofir ozeri
+* Ofir Ozeri
