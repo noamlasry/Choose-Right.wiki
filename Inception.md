@@ -1,4 +1,4 @@
-# Development Methode: 
+# Development Method: 
 
 We are working in Agile method, the project form will repond corrctely as every update that will come, exactly like one of the agile attributes, once there is an update the all system will be affected immediately by it. our team work in full corporation and consecutive contact with the client.
 
@@ -6,6 +6,8 @@ We are working in Agile method, the project form will repond corrctely as every 
 * Visual Studio Code
 * Git, Github
 * Angular
+* Firebase
+* Flamelink
 
 # Risk management:
 | Risk  | Severity | Response |
