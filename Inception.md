@@ -22,7 +22,9 @@ We are working in Agile method, the project form will repond corrctely as every 
 | Use case  | Description |
 | ------------- | ------------- |
 | Login  | Set in the main page of the website, give access by password to the registered users  |
+|home|this is the main page that directs the user to the action he wants to do. |
 | Donors  | This label will use to save the details about the company donors. it will save the history of each one of them.  |
 | Event  | The companys details of each event. where it takes place and when etc. |
-|staff| details about the current staff for contactinng each other|
+|staff| details about the current staff for contactinng each other. |
+|classes|information and history about classes. whos the lecturer and what school etc.|
 
