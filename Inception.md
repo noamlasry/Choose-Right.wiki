@@ -1,5 +1,4 @@
 # SDS - Software Design Specification
-|--------------|
 
 # Development Method: 
 
