@@ -28,5 +28,7 @@ Our team works in the Agile method. Any update or change is presented and evalua
 |Staff| Details about the current staff for contactinng each other. |
 |Classes| Shows information and history about classes and courses. Additionally displays the lecturer, school contact person, school name etc.|
 
+# Persistence:
+
 # Initial architecture:
 ![](http://www.up2me.co.il/images/15742118.jpg)
