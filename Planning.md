@@ -27,8 +27,12 @@ Our team works in the Agile method. Any update or change is presented and evalua
 Git, Github
 
 # Product main features
-* Homepage - will contain a link to Google calendar that is synchronized with all the activities and reminders of the association 
-* Donors - 
+1. Homepage
+Will contain a link to Google calendar that is synchronized with all the activities and reminders of the association. editing the calendar is possible through the shared Google account. 
+2. Donors page
+This page contains all the donors of the association. it is possible to add / delete a donor. any donation is filed under its own donor.
+3. Team's page
+A contact sheet of any staff personal, volunteer and lecturer of the association. 
 
 # Risk management:
 | Risk  | Severity | Response |
