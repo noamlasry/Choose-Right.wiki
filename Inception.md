@@ -34,7 +34,7 @@ The code is written in Angular Typescript, HTML and CSS.
 As a team we found this combination ideal.
 
 # Development Diagram:
-![](http://www.up2me.co.il/images/Development Diagram.PNG)
+![](http://www.up2me.co.il/images/3472102.png)
 
 # Initial architecture:
 ![](http://www.up2me.co.il/images/15742118.jpg)
