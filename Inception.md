@@ -29,6 +29,9 @@ Our team works in the Agile method. Any update or change is presented and evalua
 |Classes| Shows information and history about classes and courses. Additionally displays the lecturer, school contact person, school name etc.|
 
 # Persistence:
+We chose a free storage platform in order to satisfy the costumer. Firebase is the app's development and storage platform.     
+The code is written in Angular Typescript, HTML and CSS. 
+As a team we found this combination ideal.
 
 # Initial architecture:
 ![](http://www.up2me.co.il/images/15742118.jpg)
