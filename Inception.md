@@ -33,5 +33,8 @@ We chose a free storage platform in order to satisfy the costumer. Firebase is t
 The code is written in Angular Typescript, HTML and CSS. 
 As a team we found this combination ideal.
 
+# Development Diagram:
+![](http://www.up2me.co.il/images/Development Diagram.PNG)
+
 # Initial architecture:
 ![](http://www.up2me.co.il/images/15742118.jpg)
