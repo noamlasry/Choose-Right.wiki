@@ -1,5 +1,17 @@
 # SDS - Software Design Specification
 
+# Introduction Document Goals
+According to the use cases and the user stories, we'll build a guideline scheme for our project. This Document will describe the system architecture.
+The goals of design page are:
+
+* Preparation for the realization of our software.
+* Planning the system correctly and efficiently.
+* Help us to split the tasks of the implementation between team members.
+* Checking correctness of software design.
+* find the right Risk table and demands chart.
+* Realizing preparation clearly code.
+* Focus on the developments we should think about in advance, before we start coding.
+
 # Development Method: 
 
 Our team works in the Agile method. Any update or change is presented and evaluated by the client. In ideal, the team tries to deliver small releases of the product every two weeks in order to ensure the client full satisfaction.
@@ -10,6 +22,13 @@ Our team works in the Agile method. Any update or change is presented and evalua
 * Angular
 * Firebase
 * Flamelink
+
+# Version control
+Git, Github
+
+# Product main features
+* Homepage - will contain a link to Google calendar that is synchronized with all the activities and reminders of the association 
+* Donors - 
 
 # Risk management:
 | Risk  | Severity | Response |
