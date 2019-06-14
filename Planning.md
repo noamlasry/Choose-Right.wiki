@@ -40,17 +40,17 @@ A contact sheet of any staff personal, volunteer and lecturer of the association
 | Lack of time / delays in project progress  | Medium  | Pre-categorize requirements by importance and conclude with the client on which of them can not be waived  |
 | Lack of resources  | low  | Alternative cheap Resources shown in the course   |
 | Sudden changes from the client side  | High  | Save spare time and incrace the meeting with the client|
-| Lack of communication on the team  | Medium  | Once a week Face-to-face meeting and fully conection by what up group|
+| Lack of communication on the team  | Medium  | Once a week Face-to-face meeting and fully connection by what up group|
 | Unexpected security problem in the system  | High  | In-depth tests for each change  |
 
 # Use case:
 | Use case  | Description |
 | ------------- | ------------- |
 | Login  | Set in the main page of the website, grants access by password to the registered users  |
-|Home|this is the main page that directs the user to the action he wants to do. |
+|Calendar (in Home)| The calendar is synced with the entire system and google calendar. will support alerts and group msgs |
 | Donors  | This label will use to save the details about the company donors. it will save the history of each one of them.  |
 | Event  | The companys details of each event. where it takes place and when etc. |
-|Staff| Details about the current staff for contactinng each other. |
+|Staff| Details about the current staff for contacting each other. |
 |Classes| Shows information and history about classes and courses. Additionally displays the lecturer, school contact person, school name etc.|
 
 # Persistence:
