@@ -57,6 +57,8 @@ A contact sheet of any staff personal, volunteer and lecturer of the association
 We chose a free storage platform in order to satisfy the costumer. Firebase is the app's development and storage platform.     
 The code is written in Angular Typescript, HTML and CSS. 
 As a team we found this combination ideal.
+# Initial Tests
+![](http://www.up2me.co.il/images/11732578.png)
 
 # Development Diagram:
 ![](http://www.up2me.co.il/images/3472102.png)
