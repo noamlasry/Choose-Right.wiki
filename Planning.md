@@ -48,10 +48,10 @@ A contact sheet of any staff personal, volunteer and lecturer of the association
 | ------------- | ------------- |
 | Login  | Set in the main page of the website, grants access by password to the registered users  |
 |Calendar (in Home)| The calendar is synced with the entire system and google calendar. will support alerts and group msgs |
-| Donors  | This label will use to save the details about the company donors. it will save the history of each one of them.  |
-| Event  | The companys details of each event. where it takes place and when etc. |
-|Staff| Details about the current staff for contacting each other. |
-|Classes| Shows information and history about classes and courses. Additionally displays the lecturer, school contact person, school name etc.|
+| Donors info | This label will use to save the details about the company donors. it will save the history of each one of them.  |
+| Event info | Synced with the calendar. contains all the details on any special event. |
+|Staff info| Details about the current staff - management, volunteers and lecturers. Email, phone, Birth date and management staff notes. |
+|Classes info| Shows information and history about classes and courses. Additionally displays the lecturer, school contact person, school name etc.|
 
 # Persistence:
 We chose a free storage platform in order to satisfy the costumer. Firebase is the app's development and storage platform.     
